@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:30:41.083680+09:00",
+  "updated_at": "2026-11-30T19:30:50.070755+09:00",
   "services": [
     {
       "id": "muse",
@@ -15,16 +15,17 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 42,
-      "remain_pct": 58,
-      "reset_label": "11月30日 18:17"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "11月30日 23:51",
+      "reset_at": "2026-11-30T23:51:00+09:00"
     },
     {
       "id": "codex_weekly",
       "kind": "weekly",
       "name": "Codex 週間",
-      "used_pct": 17,
-      "remain_pct": 83,
+      "used_pct": 18,
+      "remain_pct": 82,
       "reset_label": "12月6日 23:39",
       "reset_at": "2026-12-06T23:39:00+09:00"
     },
@@ -41,11 +42,11 @@
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "used_pct": 9,
-      "remain_pct": 91,
-      "reset_label": "11月30日 18:59",
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "12月7日 19:00",
       "note": "",
-      "reset_at": "2026-11-30T18:59:00+09:00"
+      "reset_at": "2026-12-07T19:00:00+09:00"
     },
     {
       "id": "claude_code",

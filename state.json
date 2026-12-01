@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:30:27.639773+09:00",
+  "updated_at": "2026-12-02T07:30:25.737100+09:00",
   "services": [
     {
       "id": "muse",
@@ -15,8 +15,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 9,
-      "remain_pct": 91,
+      "used_pct": 12,
+      "remain_pct": 88,
       "reset_label": "12月2日 08:49",
       "reset_at": "2026-12-02T08:49:00+09:00"
     },

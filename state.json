@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T18:30:22.358492+09:00",
+  "updated_at": "2026-12-01T19:30:18.653451+09:00",
   "services": [
     {
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 1,
-      "remain_pct": 99,
+      "used_pct": 2,
+      "remain_pct": 98,
       "reset_label": "12月8日 12:24",
       "note": "追加トークン 20億 残",
       "reset_at": "2026-12-08T12:24:00+09:00"

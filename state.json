@@ -4,75 +4,75 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "note": "追加トークン 20億 残",
+      "used_pct": 8,
       "remain_pct": 92,
-      "reset_at": "2026-12-08T12:24:00+09:00",
       "reset_label": "12月8日 12:24",
-      "used_pct": 8
+      "reset_at": "2026-12-08T12:24:00+09:00",
+      "note": "追加トークン 20億 残"
     },
     {
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "remain_pct": 94,
-      "reset_at": "2026-12-03T01:03:00+09:00",
+      "used_pct": 11,
+      "remain_pct": 89,
       "reset_label": "12月3日 01:03",
-      "used_pct": 6
+      "reset_at": "2026-12-03T01:03:00+09:00"
     },
     {
       "id": "codex_weekly",
       "kind": "weekly",
       "name": "Codex 週間",
-      "remain_pct": 95,
-      "reset_at": "2026-12-09T13:48:00+09:00",
+      "used_pct": 6,
+      "remain_pct": 94,
       "reset_label": "12月9日 13:48",
-      "used_pct": 5
+      "reset_at": "2026-12-09T13:48:00+09:00"
     },
     {
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "note": "",
+      "used_pct": 0,
       "remain_pct": 100,
       "reset_label": "",
-      "used_pct": 0
+      "note": ""
     },
     {
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "note": "",
+      "used_pct": 1,
       "remain_pct": 99,
-      "reset_at": "2026-12-07T19:00:00+09:00",
-      "reset_label": "12月7日 19:00",
-      "used_pct": 1
+      "reset_label": "12月7日 18:59",
+      "reset_at": "2026-12-07T18:59:00+09:00",
+      "note": ""
     },
     {
-      "balance_label": "$9.87",
-      "credit_total_label": "$40",
       "id": "claude_code",
       "kind": "credit",
       "name": "Claude Code",
-      "remain_pct": 36.4
+      "remain_pct": 36.4,
+      "balance_label": "$9.87",
+      "credit_total_label": "$40"
     },
     {
-      "balance_label": "約$13.22",
-      "credit_total_label": "$15.02",
       "id": "openai",
       "kind": "credit",
       "name": "OpenAI API",
-      "remain_pct": 88
+      "remain_pct": 88,
+      "balance_label": "約$13.22",
+      "credit_total_label": "$15.02"
     },
     {
-      "balance_label": "約$3.98",
-      "credit_total_label": "$5.00",
       "id": "xai",
       "kind": "credit",
       "name": "xAI API",
-      "remain_pct": 79.7
+      "remain_pct": 79.7,
+      "balance_label": "約$3.98",
+      "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-02T22:36:18+09:00",
+  "updated_at": "2026-12-02T23:33:26+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

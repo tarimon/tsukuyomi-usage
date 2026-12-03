@@ -14,10 +14,10 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 20,
-      "remain_pct": 80,
-      "reset_label": "12月4日 03:11",
-      "reset_at": "2026-12-04T03:11:00+09:00"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "12月4日 08:51",
+      "reset_at": "2026-12-04T08:51:00+09:00"
     },
     {
       "id": "codex_weekly",
@@ -69,7 +69,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-04T03:31:19.844830+09:00",
+  "updated_at": "2026-12-04T04:30:20.796139+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

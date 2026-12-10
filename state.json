@@ -26,7 +26,7 @@
       "used_pct": 94,
       "remain_pct": 6,
       "reset_label": "12月10日 16:45",
-      "reset_at": "2026-12-10T16:45:00+09:00"
+      "reset_at": "2026-12-17T16:45:00+09:00"
     },
     {
       "id": "claudepro_5h",
@@ -70,7 +70,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-10T16:30:16.486597+09:00",
+  "updated_at": "2026-12-10T17:30:39.922200+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 31,
-      "remain_pct": 69,
+      "used_pct": 32,
+      "remain_pct": 68,
       "reset_label": "12月15日 12:24",
       "reset_at": "2026-12-15T12:24:00+09:00",
       "note": "追加トークン 20億 残"
@@ -14,8 +14,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 2,
-      "remain_pct": 98,
+      "used_pct": 4,
+      "remain_pct": 96,
       "reset_label": "12月11日 08:46",
       "reset_at": "2026-12-11T08:46:00+09:00"
     },
@@ -70,7 +70,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-11T05:30:26.946561+09:00",
+  "updated_at": "2026-12-11T06:30:23.695630+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

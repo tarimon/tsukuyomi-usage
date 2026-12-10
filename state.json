@@ -17,7 +17,7 @@
       "used_pct": 23,
       "remain_pct": 77,
       "reset_label": "12月10日 02:46",
-      "reset_at": "2026-12-11T02:46:00+09:00"
+      "reset_at": "2027-12-10T02:46:00+09:00"
     },
     {
       "id": "codex_weekly",
@@ -70,7 +70,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-10T11:30:28.182318+09:00",
+  "updated_at": "2026-12-10T12:30:17.057636+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

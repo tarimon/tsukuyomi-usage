@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 21,
-      "remain_pct": 79,
+      "used_pct": 22,
+      "remain_pct": 78,
       "reset_label": "12月15日 12:24",
       "reset_at": "2026-12-15T12:24:00+09:00",
       "note": "追加トークン 20億 残"
@@ -70,7 +70,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-10T10:30:36.758404+09:00",
+  "updated_at": "2026-12-10T11:30:28.182318+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

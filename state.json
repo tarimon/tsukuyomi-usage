@@ -14,10 +14,10 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 11,
-      "remain_pct": 89,
-      "reset_label": "12月12日 05:46",
-      "reset_at": "2026-12-12T05:46:00+09:00"
+      "used_pct": 2,
+      "remain_pct": 98,
+      "reset_label": "12月12日 10:46",
+      "reset_at": "2026-12-12T10:46:00+09:00"
     },
     {
       "id": "codex_weekly",
@@ -41,8 +41,8 @@
       "name": "Claude Pro",
       "used_pct": 17,
       "remain_pct": 83,
-      "reset_label": "12月14日 18:59",
-      "reset_at": "2026-12-14T18:59:00+09:00"
+      "reset_label": "12月14日 19:00",
+      "reset_at": "2026-12-14T19:00:00+09:00"
     },
     {
       "id": "claude_code",
@@ -69,7 +69,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-12T05:30:27.203007+09:00",
+  "updated_at": "2026-12-12T06:30:15.734498+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

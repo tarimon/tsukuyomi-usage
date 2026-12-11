@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 42,
-      "remain_pct": 58,
+      "used_pct": 43,
+      "remain_pct": 57,
       "reset_label": "12月15日 12:24",
       "reset_at": "2026-12-15T12:24:00+09:00",
       "note": "追加トークン 20億 残"
@@ -14,8 +14,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 4,
-      "remain_pct": 96,
+      "used_pct": 6,
+      "remain_pct": 94,
       "reset_label": "12月12日 00:45",
       "reset_at": "2026-12-12T00:45:00+09:00"
     },
@@ -32,9 +32,10 @@
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "used_pct": 0,
-      "remain_pct": 100,
-      "reset_label": ""
+      "used_pct": 2,
+      "remain_pct": 98,
+      "reset_label": "12月12日 02:39",
+      "reset_at": "2026-12-12T02:39:00+09:00"
     },
     {
       "id": "claudepro_weekly",
@@ -70,7 +71,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-11T21:30:09.918872+09:00",
+  "updated_at": "2026-12-11T22:30:29.343775+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

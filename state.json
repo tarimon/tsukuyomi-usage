@@ -32,15 +32,17 @@
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "used_pct": 0,
-      "remain_pct": 100
+      "used_pct": 6,
+      "remain_pct": 94,
+      "reset_label": "12月14日 16:59",
+      "reset_at": "2026-12-14T16:59:00+09:00"
     },
     {
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "used_pct": 37,
-      "remain_pct": 63,
+      "used_pct": 38,
+      "remain_pct": 62,
       "reset_label": "12月14日 18:59",
       "reset_at": "2026-12-14T18:59:00+09:00"
     },
@@ -69,7 +71,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-14T11:31:02.618280+09:00",
+  "updated_at": "2026-12-14T12:30:24.518831+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

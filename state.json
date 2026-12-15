@@ -42,8 +42,8 @@
       "name": "Claude Pro",
       "used_pct": 36,
       "remain_pct": 64,
-      "reset_label": "12月21日 19:00",
-      "reset_at": "2026-12-21T19:00:00+09:00"
+      "reset_label": "12月21日 18:59",
+      "reset_at": "2026-12-21T18:59:00+09:00"
     },
     {
       "id": "claude_code",
@@ -70,7 +70,7 @@
       "credit_total_label": "$5.00"
     }
   ],
-  "updated_at": "2026-12-16T05:30:39.383013+09:00",
+  "updated_at": "2026-12-16T06:30:28.506005+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

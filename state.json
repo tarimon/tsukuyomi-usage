@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 57,
-      "remain_pct": 43,
+      "used_pct": 59,
+      "remain_pct": 41,
       "reset_label": "12月22日 12:24",
       "reset_at": "2026-12-22T12:24:00+09:00",
       "note": "追加トークン 20億 残"
@@ -32,10 +32,9 @@
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "used_pct": 30,
-      "remain_pct": 70,
-      "reset_label": "12月19日 15:20",
-      "reset_at": "2026-12-19T15:20:00+09:00"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "リセットなし"
     },
     {
       "id": "claudepro_weekly",
@@ -80,7 +79,7 @@
       "note": "2026-12-08確認／GCPクレジット ¥1,065.7（月$10特典）"
     }
   ],
-  "updated_at": "2026-12-19T14:30:13.608946+09:00",
+  "updated_at": "2026-12-19T15:30:45.297600+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

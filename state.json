@@ -14,10 +14,10 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 10,
-      "remain_pct": 90,
-      "reset_label": "12月22日 05:46",
-      "reset_at": "2026-12-22T05:46:00+09:00"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "12月22日 10:51",
+      "reset_at": "2026-12-22T10:51:00+09:00"
     },
     {
       "id": "codex_weekly",
@@ -78,7 +78,7 @@
       "note": "2026-12-08確認／GCPクレジット ¥1,065.7（月$10特典）"
     }
   ],
-  "updated_at": "2026-12-22T05:30:26.142828+09:00",
+  "updated_at": "2026-12-22T06:30:23.946539+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

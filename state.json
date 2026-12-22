@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 3,
-      "remain_pct": 97,
+      "used_pct": 4,
+      "remain_pct": 96,
       "reset_label": "12月29日 12:26",
       "reset_at": "2026-12-29T12:26:00+09:00",
       "note": "追加トークン 19億 残"
@@ -14,8 +14,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 10,
-      "remain_pct": 90,
+      "used_pct": 12,
+      "remain_pct": 88,
       "reset_label": "12月22日 21:45",
       "reset_at": "2026-12-22T21:45:00+09:00"
     },
@@ -79,7 +79,7 @@
       "note": "2026-12-08確認／GCPクレジット ¥1,065.7（月$10特典）"
     }
   ],
-  "updated_at": "2026-12-22T18:30:37.727964+09:00",
+  "updated_at": "2026-12-22T19:30:26.834460+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

@@ -4,8 +4,8 @@
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 47,
-      "remain_pct": 53,
+      "used_pct": 50,
+      "remain_pct": 50,
       "reset_label": "12月29日 12:26",
       "reset_at": "2026-12-29T12:26:00+09:00",
       "note": "追加トークン 19億 残"
@@ -80,7 +80,7 @@
       "note": "2026-12-23確認／GCPクレジット ¥2,287.26（月$10特典）"
     }
   ],
-  "updated_at": "2026-12-24T00:30:29.886520+09:00",
+  "updated_at": "2026-12-24T01:30:38.199207+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

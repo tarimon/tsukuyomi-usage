@@ -1,10 +1,14 @@
 {
   "date": "2026-12-24",
   "day_kind": "出勤",
-  "events": [],
+  "events": [
+    {
+      "title": "夜：感謝祭公式TIPSの事前設定（VRChatクライアント側：ネームプレート非表示／パーソナルスペースON／アバターカリング／カメラのレンズ非表示）。試行2本（codex-plugin-cc／chrome-devtools-mcp）と同じ晩なので短めに"
+    }
+  ],
   "weather": "",
-  "note": "",
-  "updated_at": "2026-12-24T00:30:49+09:00",
+  "note": "夜は感謝祭TIPS事前設定＋試行2本。VRChat側の設定は短時間で済ませる",
+  "updated_at": "2026-12-24T07:30:50+09:00",
   "week": [
     {
       "date": "2026-12-24",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:30:29.676258+09:00",
+  "updated_at": "2026-12-28T19:30:40.379624+09:00",
   "services": [
     {
       "id": "muse",
@@ -40,10 +40,10 @@
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "used_pct": 2,
-      "remain_pct": 98,
-      "reset_label": "12月28日 19:00",
-      "reset_at": "2026-12-28T19:00:00+09:00"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "1月4日 19:00",
+      "reset_at": "2027-01-04T19:00:00+09:00"
     },
     {
       "id": "claude_code",

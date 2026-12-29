@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:30:28.647830+09:00",
+  "updated_at": "2026-12-29T09:30:36.833949+09:00",
   "services": [
     {
       "id": "muse",
@@ -17,17 +17,17 @@
       "name": "Codex 5時間",
       "used_pct": 2,
       "remain_pct": 98,
-      "reset_label": "12月29日 11:46",
-      "reset_at": "2026-12-29T11:46:00+09:00"
+      "reset_label": "12月29日 13:45",
+      "reset_at": "2026-12-29T13:45:00+09:00"
     },
     {
       "id": "codex_weekly",
       "kind": "weekly",
       "name": "Codex 週間",
-      "used_pct": 8,
-      "remain_pct": 92,
-      "reset_label": "1月4日 09:46",
-      "reset_at": "2027-01-04T09:46:00+09:00"
+      "used_pct": 0,
+      "remain_pct": 100,
+      "reset_label": "1月5日 08:45",
+      "reset_at": "2027-01-05T08:45:00+09:00"
     },
     {
       "id": "claudepro_5h",

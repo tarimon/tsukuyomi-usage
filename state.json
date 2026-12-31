@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:30:22.713404+09:00",
+  "updated_at": "2027-01-01T07:30:35.750411+09:00",
   "services": [
     {
       "id": "muse",
@@ -33,15 +33,17 @@
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "used_pct": 0,
-      "remain_pct": 100
+      "used_pct": 6,
+      "remain_pct": 94,
+      "reset_label": "1月1日 12:00",
+      "reset_at": "2027-01-01T12:00:00+09:00"
     },
     {
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "used_pct": 4,
-      "remain_pct": 96,
+      "used_pct": 5,
+      "remain_pct": 95,
       "reset_label": "1月4日 19:00",
       "reset_at": "2027-01-04T19:00:00+09:00"
     },

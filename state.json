@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T21:30:40.924043+09:00",
+  "updated_at": "2026-12-31T22:30:45.493421+09:00",
   "services": [
     {
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 41,
-      "remain_pct": 59,
+      "used_pct": 44,
+      "remain_pct": 56,
       "reset_label": "1月5日 12:26",
       "reset_at": "2027-01-05T12:26:00+09:00",
       "note": "追加トークン 15億 残"
@@ -15,8 +15,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 5,
-      "remain_pct": 95,
+      "used_pct": 7,
+      "remain_pct": 93,
       "reset_label": "1月1日 00:46",
       "reset_at": "2027-01-01T00:46:00+09:00"
     },

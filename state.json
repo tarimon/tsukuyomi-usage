@@ -1,86 +1,86 @@
 {
-  "updated_at": "2027-01-01T09:30:28.689129+09:00",
   "services": [
     {
       "id": "muse",
       "kind": "weekly",
       "name": "Muse",
-      "used_pct": 53,
+      "note": "追加トークン 15億 残",
       "remain_pct": 47,
-      "reset_label": "1月5日 12:26",
       "reset_at": "2027-01-05T12:26:00+09:00",
-      "note": "追加トークン 15億 残"
+      "reset_label": "1月5日 12:26",
+      "used_pct": 53
     },
     {
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 5,
-      "remain_pct": 95,
+      "remain_pct": 91,
+      "reset_at": "2027-01-01T10:46:00+09:00",
       "reset_label": "1月1日 10:46",
-      "reset_at": "2027-01-01T10:46:00+09:00"
+      "used_pct": 9
     },
     {
       "id": "codex_weekly",
       "kind": "weekly",
       "name": "Codex 週間",
-      "used_pct": 28,
       "remain_pct": 72,
+      "reset_at": "2027-01-06T11:46:00+09:00",
       "reset_label": "1月6日 11:46",
-      "reset_at": "2027-01-06T11:46:00+09:00"
+      "used_pct": 28
     },
     {
       "id": "claudepro_5h",
       "kind": "window",
       "name": "Claude Pro",
-      "used_pct": 6,
       "remain_pct": 94,
+      "reset_at": "2027-01-01T12:00:00+09:00",
       "reset_label": "1月1日 12:00",
-      "reset_at": "2027-01-01T12:00:00+09:00"
+      "used_pct": 6
     },
     {
       "id": "claudepro_weekly",
       "kind": "weekly",
       "name": "Claude Pro",
-      "used_pct": 5,
       "remain_pct": 95,
+      "reset_at": "2027-01-04T19:00:00+09:00",
       "reset_label": "1月4日 19:00",
-      "reset_at": "2027-01-04T19:00:00+09:00"
+      "used_pct": 5
     },
     {
+      "balance_label": "$23.25",
+      "credit_total_label": "$60",
       "id": "claude_code",
       "kind": "credit",
       "name": "Claude Code",
-      "remain_pct": 100,
-      "balance_label": "$23.25",
-      "credit_total_label": "$60"
+      "remain_pct": 100
     },
     {
+      "balance_label": "約$9.38",
+      "credit_total_label": "$15.02",
       "id": "openai",
       "kind": "credit",
       "name": "OpenAI API",
-      "remain_pct": 62,
-      "balance_label": "約$9.38",
-      "credit_total_label": "$15.02"
+      "remain_pct": 62
     },
     {
+      "balance_label": "約$2.78",
+      "credit_total_label": "$5.00",
       "id": "xai",
       "kind": "credit",
       "name": "xAI API",
-      "remain_pct": 56,
-      "balance_label": "約$2.78",
-      "credit_total_label": "$5.00"
+      "remain_pct": 56
     },
     {
+      "balance_label": "¥800",
+      "credit_total_label": "プリペイド ¥800",
       "id": "gemini",
       "kind": "credit",
       "name": "Gemini API",
-      "remain_pct": 100,
-      "balance_label": "¥800",
-      "credit_total_label": "プリペイド ¥800",
-      "note": "2026-12-23確認／GCPクレジット ¥2,287.26（月$10特典）"
+      "note": "2026-12-23確認／GCPクレジット ¥2,287.26（月$10特典）",
+      "remain_pct": 100
     }
   ],
+  "updated_at": "2027-01-01T10:30:55+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",

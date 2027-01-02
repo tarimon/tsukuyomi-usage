@@ -14,8 +14,8 @@
       "id": "codex_5h",
       "kind": "window",
       "name": "Codex 5時間",
-      "used_pct": 13,
-      "remain_pct": 87,
+      "used_pct": 15,
+      "remain_pct": 85,
       "reset_label": "1月2日 16:46",
       "reset_at": "2027-01-02T16:46:00+09:00"
     },
@@ -78,7 +78,7 @@
       "remain_pct": 100
     }
   ],
-  "updated_at": "2027-01-02T14:30:23.022322+09:00",
+  "updated_at": "2027-01-02T15:30:28.415044+09:00",
   "icons": {
     "muse": {
       "file": "icon-muse.b64",
